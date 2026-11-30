@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-10-30T23:19:16.852841+08:00",
+  "checked_at": "2026-11-30T23:24:47.751206+08:00",
   "artifact": "weekly_pdf",
   "result": {
     "status": "current",
-    "expected_date": "2026-10-30",
-    "observed_date": "2026-10-30",
+    "expected_date": "2026-11-27",
+    "observed_date": "2026-11-27",
     "pages": 4,
-    "modified_time": "2026-10-30T13:50:21.431Z"
+    "modified_time": "2026-11-27T23:05:23.695Z"
   },
-  "audit_run_url": "https://github.com/ryan-AI-stock/AI_stock_rotation_radar/actions/runs/41079531393",
+  "audit_run_url": "https://github.com/ryan-AI-stock/AI_stock_rotation_radar/actions/runs/46449908625",
   "purpose": "Verified output freshness and scheduled-publication maintenance"
 }
